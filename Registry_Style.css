@@ -1,0 +1,316 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    border: border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+
+header{
+    
+    top: 0;
+    left: 0;
+    width: 100%;
+    position: relative;
+    padding: 5px 50px;
+    background: rgb(5, 22, 36);
+    border: .5px solid #262d37;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 60;
+
+}
+.Logo{
+    font-size: 5px;
+    color: #b81a1a;
+    user-select: none;
+}
+
+.navigation a{
+    bottom: 25px;
+    position: relative;
+    font-size: 1.5rem;
+    color: #f1f1f2;
+    text-decoration: solid;
+    font-weight: 200px;
+    margin-left: 50px;
+    
+}
+.navigation a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background: #ee0606;
+    border-radius: 5px;
+    transform: scaleX(0);
+    transition: transform .5s;
+}
+.navigation a:hover::after {
+    transform: scaleX(1);
+}
+.navigation a:hover {
+    color: greenyellow;
+}
+
+.navigation .btnlogin-popup {
+    
+    width: 100px;
+    height: 40px;
+    position: relative;
+    right: 60px;
+    top: 20px;
+    background: transparent;
+    border: 2px solid #fff;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    color: rgb(2, 246, 71);
+    font-weight: 200px;
+    margin-left: 40px;
+    transition: 1s;
+
+}
+.navigation .btnlogin-popup:hover {
+    color: rgb(59, 0, 255);
+    background-color: rgb(80, 244, 80);
+
+}
+.logo {
+     font-size: 3rem;
+   
+    color: white;
+   
+    
+
+}
+.nav-address {
+
+
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+   
+   
+    font-size: 4rem;
+    
+    color: #fff;
+    paint-order: markers;
+}
+.nav-address:hover{
+    border-radius: 3px;
+    border: 2px solid transparent;
+    -webkit-text-fill-color: #a9ed09;
+    
+
+}
+
+.wrapper {
+    height: 440px;
+    width: 400px;
+    position: relative;
+
+    left: 600px;
+    top: 80px;
+    background-color: transparent;
+    border: 2px solid #073784;
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 30px #ee0606;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    
+}
+.form-box {
+    position: relative;
+    top: 5px;
+
+}
+h2 {
+    justify-content: top;
+    text-align: center;
+    position: relative;
+    height: 100px;
+    margin-top: none;
+    padding-top: none;
+    background-color: none;
+
+}
+.input-box {
+    position: absolute;
+    bottom: 80%;
+    left: 5px;
+    
+}
+
+.Remember-Forgot {
+    height: 20px;
+    position: relative;
+    top: 20px;
+}
+
+
+ .input-box1 {
+    position: relative;
+    top: 0;
+    border-bottom: 2px solid transparent;
+    border-bottom: 20px solid transparent;
+    justify-content: center;
+    align-items: center;
+    
+    
+ }
+.btn {
+    position: relative;
+    top: 30px;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    height: 30px;
+    width: 100%;
+    background-color: #8bdcff;
+    
+    padding: none;
+    border-start-end-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    transition: 1s;
+}
+.btn:hover {
+    color: rgb(59, 0, 255);
+    background-color: rgb(80, 244, 80);
+
+}
+.login-register {
+    position: relative;
+    top: 80px;
+}
+body {
+   
+   background: url('image\BACKGROUND.png') no-repeat;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   background-color: #100636;
+    
+    background-size: cover;
+    background-position: center;
+    text-decoration: none;
+}
+
+@media only screen and (max-width: 768px) {
+  /* Styles for tablets and smaller screens */
+}
+
+@media only screen and (max-width: 480px) {
+  /* Styles for mobile phones */
+}
+
+ @media only screen and (max-width: 768px) {
+    body {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .wrapper {
+        width: 90%;
+        margin: auto;
+    }
+
+    .navigation {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .btnlogin-popup {
+        margin-top: 10px;
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    body {
+        background-size: cover;
+        font-size: 14px;
+    }
+
+    .form-box {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .navigation a {
+        display: block;
+        margin: 5px 0;
+    }
+}
+.Section {
+    
+    /* border: 3px solid greenyellow; */
+    border-radius: 10px;
+    height: 100vh;
+    width: 190vh;
+    display: flex;
+    margin-top: 4vh;
+    color: #04ccfe;
+    
+}
+h1 {
+    text-align: center;
+    color: #6bd2e9;
+}
+.About-text {
+    height: 50vh;
+    width: 130vh;
+    margin-top: 9vh;
+    padding: 20px;
+    margin-left: 4vh;
+    
+    background: transparent;
+    color: whitesmoke;
+    font-display: fallback;
+    font-style: oblique;
+    font-family: 'Times New Roman', Times, serif;
+    animation: infinite;
+    
+}
+.About-text:active-view-transition {
+    animation: fadeIn 1s ease-in-out;
+}
+#About-photo {
+    height: 40em;
+    width: 30em;
+    background: transparent;
+}
+footer {
+    height: 60px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    
+    background-color: rgb(5, 22, 36);
+    color: white;
+    text-align: center;
+    padding:  0;
+    border: .5px solid #262d37;
+
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
